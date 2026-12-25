@@ -36,7 +36,7 @@ jobs:
         with:
           go-version-file: go.mod
       # go run instead of the gosec action: its image may lag behind the Go version in go.mod.
-      - run: go run github.com/securego/gosec/v2/cmd/gosec@v2.30.0 ./...
+      - run: go run github.com/securego/gosec/v2/cmd/gosec@v2.31.0 ./...
 
   govulncheck:
     runs-on: ubuntu-latest
